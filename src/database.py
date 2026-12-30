@@ -33,3 +33,12 @@ def add_task(title, description=None, priority="Medium", due_date=None):
 
     connection.commit()
     connection.close()
+
+
+def get_tasks():
+	connection = sqlite3.connect(DB_PATH)
+	cursor = connection.execute("SELECT * FROM tasks")
+	tasks = cursor.fetchall()
+
+	connection.close()
+	return tasks

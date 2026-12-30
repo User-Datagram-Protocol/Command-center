@@ -1,4 +1,4 @@
-from database import initialize_database, add_task
+from database import initialize_database, add_task, get_tasks
 
 
 
@@ -14,7 +14,8 @@ def main():
 
 	print("Task added successfully!")
 
-	
+tasks = get_tasks()
+print(tasks)	
 
 
 if __name__== "__main__":
